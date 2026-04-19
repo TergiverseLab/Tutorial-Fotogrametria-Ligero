@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 33b71fae31e6c7d438e8566dc713e666, type: 3}
+  m_Name: Carrer_Sant_Jordi
+  m_EditorClassIdentifier: 
+  m_FormatVersion: 20231020
+  m_SplatCount: 337775
+  m_BoundsMin: {x: -240, y: -240, z: -240}
+  m_BoundsMax: {x: 240, y: 240, z: 240}
+  m_DataHash:
+    serializedVersion: 2
+    Hash: f69ddcae5c13ca30945936086cacfd54
+  m_PosFormat: 1
+  m_ScaleFormat: 1
+  m_SHFormat: 2
+  m_ColorFormat: 1
+  m_PosData: {fileID: 4900000, guid: 8ac3acff843e45e4db5034ca4125b4f1, type: 3}
+  m_ColorData: {fileID: 4900000, guid: 6a53bfba9e6fb6a4e87af977e96e3c5d, type: 3}
+  m_OtherData: {fileID: 4900000, guid: 9db4d28eeedd1704781b8b1d06de846d, type: 3}
+  m_SHData: {fileID: 4900000, guid: 6d123e558d0fe254db423716305fd34e, type: 3}
+  m_ChunkData: {fileID: 4900000, guid: 745f7bb0d775ccb44853da9454e8d4fa, type: 3}
+  m_Cameras: []
